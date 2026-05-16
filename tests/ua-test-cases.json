@@ -1,0 +1,13 @@
+[
+  {"type":"email","value":"mailbox6@क्यान.संगठन","expect":true},
+  {"type":"email","value":"राम@नेपाल.नेपाल","expect":true},
+  {"type":"email","value":"مستخدم@مثال.شبكة","expect":true},
+  {"type":"email","value":"用户@例子.中国","expect":true},
+  {"type":"domain","value":"क्यान.संगठन","expect":true},
+  {"type":"domain","value":"नेपाल.नेपाल","expect":true},
+  {"type":"email","value":"abc@@gmail.com","expect":false},
+  {"type":"email","value":"@नेपाल.नेपाल","expect":false},
+  {"type":"email","value":"राम@invalid..com","expect":false},
+  {"type":"domain","value":"नेपाल!.नेपाल","expect":false},
+  {"type":"domain","value":"नेपाल..नेपाल","expect":false}
+]
